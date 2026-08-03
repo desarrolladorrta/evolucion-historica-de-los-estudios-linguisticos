@@ -1,0 +1,369 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Recurso interactivo sobre la evolución histórica de los estudios lingüísticos.">
+  <meta name="theme-color" content="#102a32">
+  <link rel="icon" href="assets/favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Unbounded:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <title>Evolución histórica de los estudios lingüísticos</title>
+</head>
+<body>
+  <!--
+    THESIS: La historia de la linguistica se comprende como una coleccion de evidencias conectadas, no como una sucesion de tarjetas o fechas aisladas.
+    OWN-WORLD: Museo-laboratorio en azul mineral, papel frio, amarillo archivo y coral; rieles cronologicos, fichas de catalogo, diagramas y controles instrumentales.
+    STORY: El estudiante observa el origen normativo, prueba el metodo comparativo, confronta a los neogramaticos y distingue tres preguntas sobre el lenguaje.
+    FIRST VIEWPORT: Una portada asimetrica enfrenta el titulo con un gran riel cronologico visual; la accion principal conduce al primer objeto interactivo de estudio.
+    FORM: Cronologia museografica, septima direccion de la lista de formas; seed e1bf6398.
+    FINISH: unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, and DESIGN.md
+  -->
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header" data-header>
+    <a class="brand" href="#inicio" aria-label="Ir al inicio">
+      <img src="assets/logo-cecar.png" alt="CECAR, Corporación Universitaria del Caribe" width="286" height="89">
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-menu-toggle>
+      <span class="sr-only">Abrir menú</span>
+      <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav id="site-nav" class="site-nav" aria-label="Navegación principal" data-nav>
+      <a href="#trayecto">Trayecto</a>
+      <a href="#laboratorio">Laboratorio</a>
+      <a href="#paradigmas">Paradigmas</a>
+      <a href="#comprueba">Comprueba</a>
+    </nav>
+    <div class="reading-progress" aria-hidden="true"><span data-progress></span></div>
+  </header>
+
+  <main id="contenido">
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="course-name">Lingüística General</p>
+        <h1 id="hero-title">El lenguaje cambió.<br>La forma de <span>estudiarlo</span>, también.</h1>
+        <p class="hero-lead">De las reglas para el “buen uso” a la búsqueda científica de patrones: recorre las ideas que transformaron el lenguaje en objeto de investigación.</p>
+        <a class="primary-action" href="#trayecto">
+          Abrir la colección
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+        </a>
+      </div>
+
+      <div class="hero-exhibit" aria-label="Síntesis cronológica desde la Antigüedad hasta el siglo XIX">
+        <div class="exhibit-caption">
+          <span>Archivo de ideas</span>
+          <span>Antigüedad — siglo XIX</span>
+        </div>
+        <div class="specimen-word" aria-hidden="true">
+          <span>norma</span>
+          <span>comparación</span>
+          <span>ley</span>
+        </div>
+        <div class="hero-rail" aria-hidden="true">
+          <i style="--x: 6%"></i><i style="--x: 29%"></i><i style="--x: 52%"></i><i style="--x: 75%"></i><i style="--x: 94%"></i>
+        </div>
+        <ol class="hero-dates" aria-label="Hitos principales">
+          <li><a href="#trayecto" data-hero-hito="panini"><strong>c. IV a. C.</strong><span>Pāṇini</span></a></li>
+          <li><a href="#trayecto" data-hero-hito="royal"><strong>1660</strong><span>Port-Royal</span></a></li>
+          <li><a href="#laboratorio" data-hero-hito="jones"><strong>1786</strong><span>W. Jones</span></a></li>
+          <li><a href="#clasificacion" data-hero-hito="schleicher"><strong>1861</strong><span>Schleicher</span></a></li>
+          <li><a href="#neogramaticos" data-hero-hito="leipzig"><strong>c. 1870</strong><span>Leipzig</span></a></li>
+        </ol>
+        <p class="exhibit-note">Cada fecha abre una pregunta distinta: ¿cómo debe usarse una lengua?, ¿de dónde proviene?, ¿qué leyes explican su cambio?</p>
+      </div>
+      <a class="scroll-cue" href="#pregunta" aria-label="Continuar a la pregunta de exploración">
+        <span>Desliza para investigar</span>
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>
+      </a>
+    </section>
+
+    <section class="guiding-question" id="pregunta" aria-labelledby="question-title">
+      <p>Pregunta de exploración</p>
+      <h2 id="question-title">¿Qué tuvo que cambiar para que el estudio del lenguaje pasara de dictar reglas a explicar regularidades?</h2>
+      <div class="learning-route" aria-label="Ruta de aprendizaje">
+        <span>Reconoce los hitos</span><i aria-hidden="true"></i>
+        <span>Experimenta con el método</span><i aria-hidden="true"></i>
+        <span>Compara los enfoques</span>
+      </div>
+    </section>
+
+    <section class="journey" id="trayecto" aria-labelledby="journey-title">
+      <header class="section-heading">
+        <div>
+          <p>Una disciplina antes de ser ciencia</p>
+          <h2 id="journey-title">La larga construcción de una gramática</h2>
+        </div>
+        <p>Selecciona cada pieza del archivo. Observa cómo la descripción formal convive, poco a poco, con la lógica, la filosofía y la norma.</p>
+      </header>
+
+      <div class="timeline-layout">
+        <div class="timeline-tabs" role="tablist" aria-label="Hitos de la gramática tradicional" aria-orientation="vertical">
+          <button id="tab-panini" role="tab" aria-selected="true" aria-controls="panel-panini" tabindex="0" data-timeline="panini">
+            <span>c. s. IV a. C.</span><strong>Tradición hindú</strong><small>Descripción formal</small>
+          </button>
+          <button id="tab-grecolatina" role="tab" aria-selected="false" aria-controls="panel-grecolatina" tabindex="-1" data-timeline="grecolatina">
+            <span>Antigüedad clásica</span><strong>Tradición grecolatina</strong><small>Lenguaje y pensamiento</small>
+          </button>
+          <button id="tab-medieval" role="tab" aria-selected="false" aria-controls="panel-medieval" tabindex="-1" data-timeline="medieval">
+            <span>Edad Media</span><strong>Gramática especulativa</strong><small>Principios universales</small>
+          </button>
+          <button id="tab-royal" role="tab" aria-selected="false" aria-controls="panel-royal" tabindex="-1" data-timeline="royal">
+            <span>1660</span><strong>Port-Royal</strong><small>Razón y estructura</small>
+          </button>
+        </div>
+
+        <div class="timeline-stage">
+          <article id="panel-panini" role="tabpanel" aria-labelledby="tab-panini" data-panel="panini">
+            <div class="artifact artifact-script" aria-hidden="true"><span>अ</span><span>इ</span><span>उ</span></div>
+            <div class="catalog-id">Objeto GT—01</div>
+            <h3>Pāṇini formula un sistema de reglas</h3>
+            <p>La <cite>Aṣṭādhyāyī</cite> ofrece una descripción fonética y morfológica exhaustiva del sánscrito védico. Su precisión y su organización algebraica permiten considerarla un antecedente de la gramática generativa.</p>
+            <dl><div><dt>Aporte</dt><dd>Reglas formalizadas</dd></div><div><dt>Lengua modelo</dt><dd>Sánscrito védico</dd></div></dl>
+          </article>
+          <article id="panel-grecolatina" role="tabpanel" aria-labelledby="tab-grecolatina" data-panel="grecolatina" hidden>
+            <div class="artifact artifact-column" aria-hidden="true"><span></span><span></span><span></span></div>
+            <div class="catalog-id">Objeto GT—02</div>
+            <h3>Grecia clasifica; Roma codifica</h3>
+            <p>Platón, Aristóteles y Dionisio de Tracia estudian la relación entre lenguaje, pensamiento y realidad. Las partes de la oración y categorías como caso, género y número pasan al modelo latino de Prisciano con fines pedagógicos y normativos.</p>
+            <dl><div><dt>Aporte</dt><dd>Terminología gramatical</dd></div><div><dt>Propósito</dt><dd>Pedagógico y normativo</dd></div></dl>
+          </article>
+          <article id="panel-medieval" role="tabpanel" aria-labelledby="tab-medieval" data-panel="medieval" hidden>
+            <div class="artifact artifact-window" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+            <div class="catalog-id">Objeto GT—03</div>
+            <h3>Los <i>modistae</i> buscan lo universal</h3>
+            <p>La gramática especulativa propone una <i>grammatica universalis</i>: los principios del lenguaje reflejarían la realidad extralingüística. Bajo la escolástica, los <i>modi significandi</i> intentan explicar cómo significan las palabras.</p>
+            <dl><div><dt>Aporte</dt><dd>Principios universales</dd></div><div><dt>Marco</dt><dd>Escolástica</dd></div></dl>
+          </article>
+          <article id="panel-royal" role="tabpanel" aria-labelledby="tab-royal" data-panel="royal" hidden>
+            <div class="artifact artifact-logic" aria-hidden="true"><span>A</span><i></i><span>B</span></div>
+            <div class="catalog-id">Objeto GT—04</div>
+            <h3>Port-Royal hace de la razón su modelo</h3>
+            <p>La <cite>Grammaire générale et raisonnée</cite> aplica el racionalismo cartesiano: la oración reflejaría la estructura universal del pensamiento lógico. Distingue una organización lógica profunda y una realización gramatical superficial.</p>
+            <dl><div><dt>Aporte</dt><dd>Estructura profunda y superficial</dd></div><div><dt>Marco</dt><dd>Racionalismo</dd></div></dl>
+          </article>
+        </div>
+      </div>
+
+      <aside class="continuity-note">
+        <svg aria-hidden="true" viewBox="0 0 32 32"><path d="M16 3v26M7 12l9-9 9 9M7 21l9 8 9-8"/></svg>
+        <div><strong>No todo quedó atrás.</strong><p>Las categorías de sustantivo, verbo y adjetivo, junto con buena parte de la terminología metalingüística, siguen presentes aunque hoy se definan con otros criterios.</p></div>
+      </aside>
+    </section>
+
+    <section class="lab" id="laboratorio" aria-labelledby="lab-title">
+      <header class="section-heading light">
+        <div>
+          <p>El giro histórico-comparativo</p>
+          <h2 id="lab-title">Cuando comparar se convirtió en método</h2>
+        </div>
+        <p>En el siglo XIX, las semejanzas dejaron de ser intuiciones aisladas: William Jones señaló el parentesco indoeuropeo en 1786, y Rask, Bopp y Grimm desarrollaron la comparación sistemática de cognados para reconstruir protolenguas.</p>
+      </header>
+
+      <div class="method-flow" aria-label="Etapas del método comparativo">
+        <div><span>1</span><strong>Reunir cognados</strong><small>Formas con origen común</small></div>
+        <svg aria-hidden="true" viewBox="0 0 80 24"><path d="M2 12h72m-8-7 8 7-8 7"/></svg>
+        <div><span>2</span><strong>Detectar correspondencias</strong><small>Patrones fonéticos regulares</small></div>
+        <svg aria-hidden="true" viewBox="0 0 80 24"><path d="M2 12h72m-8-7 8 7-8 7"/></svg>
+        <div><span>3</span><strong>Reconstruir</strong><small>Un posible ancestro común</small></div>
+      </div>
+
+      <div class="sound-workbench">
+        <div class="workbench-copy">
+          <p class="bench-label">Experimento fonético</p>
+          <h3>Activa la Ley de Grimm</h3>
+          <p>Una correspondencia no es una palabra parecida por azar. Es un cambio recurrente que aparece bajo condiciones sistemáticas.</p>
+          <button class="sound-trigger" type="button" data-sound-trigger aria-controls="sound-demo" aria-pressed="false">
+            <span>Aplicar cambio</span>
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-5-5 5 5-5 5"/></svg>
+          </button>
+        </div>
+        <div class="sound-demo" id="sound-demo" aria-live="polite" data-sound-demo>
+          <div class="proto-form"><small>Protoindoeuropeo</small><strong>*p</strong><span>oclusiva sorda</span></div>
+          <div class="shift-track" aria-hidden="true"><i></i><span>cambio regular</span></div>
+          <div class="proto-form result"><small>Protogermánico</small><strong>*<span data-result-letter>?</span></strong><span data-result-name>activa el cambio</span></div>
+          <div class="cognate-pair" data-cognates hidden>
+            <span><small>Latín</small><b><mark>p</mark>ater</b></span>
+            <i aria-hidden="true">↔</i>
+            <span><small>Inglés</small><b><mark>f</mark>ather</b></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="classification" id="clasificacion">
+        <div class="classification-intro">
+          <p>Dos maneras de ordenar la diversidad</p>
+          <h3>Origen no es lo mismo que estructura</h3>
+          <p>Alterna los lentes para descubrir que una lengua puede clasificarse por su parentesco histórico o por la manera como organiza sus palabras.</p>
+        </div>
+        <div class="classification-switch" role="group" aria-label="Modelo de clasificación">
+          <button type="button" class="active" data-classification="genealogica" aria-pressed="true">Genealógica</button>
+          <button type="button" data-classification="tipologica" aria-pressed="false">Tipológica</button>
+        </div>
+        <div class="classification-view" data-classification-view>
+          <div class="family-tree" data-view="genealogica">
+            <div class="tree-root">Protoindoeuropeo</div>
+            <div class="tree-branches"><span>Germánicas</span><span>Románicas</span><span>Indoiranias</span></div>
+            <p><strong>Modelo del árbol · Schleicher, 1861</strong><br>Representa familias como relaciones de descendencia directa.</p>
+          </div>
+          <div class="type-samples" data-view="tipologica" hidden>
+            <div><span>una forma</span><strong>Aislantes</strong><small>Palabras con poca variación interna</small></div>
+            <div><span>pieza + pieza</span><strong>Aglutinantes</strong><small>Morfemas claramente segmentables</small></div>
+            <div><span>forma fusionada</span><strong>Flexivas</strong><small>Un morfema expresa varios valores</small></div>
+            <p><strong>Schlegel y Humboldt</strong><br>Agrupa lenguas por rasgos estructurales, independientemente de su origen.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="neogrammarians" id="neogramaticos" aria-labelledby="neo-title">
+      <div class="neo-heading">
+        <p>Escuela de Leipzig · c. 1870</p>
+        <h2 id="neo-title">Una ley sin excepciones.<br>Y una fuerza que reordena.</h2>
+        <p>Leskien, Brugmann y Osthoff radicalizaron la exigencia científica: el cambio fonético debía operar con regularidad absoluta en un periodo, dialecto y contexto determinados.</p>
+      </div>
+      <div class="balance" data-balance>
+        <div class="balance-beam" aria-hidden="true"><i></i><span></span></div>
+        <button type="button" data-balance-button="ley" aria-expanded="true">
+          <span>Ley fonética</span><strong>Regularidad mecánica</strong><small>Si parece haber una excepción, debe explicarla otra ley o la analogía.</small>
+        </button>
+        <button type="button" data-balance-button="analogia" aria-expanded="false">
+          <span>Analogía</span><strong>Presión psicológica</strong><small>Los patrones más frecuentes regularizan formas e introducen cambios morfológicos.</small>
+        </button>
+      </div>
+      <div class="neo-question">
+        <span>La tensión productiva</span>
+        <p>La ley explica la estabilidad del patrón; la analogía explica por qué los hablantes pueden reorganizarlo.</p>
+      </div>
+    </section>
+
+    <section class="paradigms" id="paradigmas" aria-labelledby="paradigm-title">
+      <header class="section-heading">
+        <div>
+          <p>Tres preguntas, tres enfoques</p>
+          <h2 id="paradigm-title">El método depende de lo que quieres saber</h2>
+        </div>
+        <p>Explora una misma situación desde tres concepciones. Ninguna pregunta produce los mismos datos ni la misma clase de respuesta.</p>
+      </header>
+
+      <div class="question-lens">
+        <div class="lens-prompt">
+          <span>Situación de análisis</span>
+          <blockquote>Una comunidad dice <q>habían muchas personas</q>.</blockquote>
+          <p>¿Qué haría cada enfoque con este dato?</p>
+        </div>
+        <div class="lens-controls" role="tablist" aria-label="Enfoques metodológicos">
+          <button id="lens-tab-normativo" role="tab" aria-selected="true" aria-controls="lens-normativo" data-lens="normativo">Normativo</button>
+          <button id="lens-tab-descriptivo" role="tab" aria-selected="false" aria-controls="lens-descriptivo" data-lens="descriptivo" tabindex="-1">Descriptivo</button>
+          <button id="lens-tab-explicativo" role="tab" aria-selected="false" aria-controls="lens-explicativo" data-lens="explicativo" tabindex="-1">Explicativo</button>
+        </div>
+        <div class="lens-panels">
+          <article id="lens-normativo" role="tabpanel" aria-labelledby="lens-tab-normativo" data-lens-panel="normativo">
+            <p class="lens-question">¿Cómo se debe hablar o escribir?</p>
+            <h3>Contrasta el uso con una norma de prestigio.</h3>
+            <dl><div><dt>Objetivo</dt><dd>Dictar reglas de “uso correcto”.</dd></div><div><dt>Unidad</dt><dd>La oración considerada correcta.</dd></div><div><dt>Predominio</dt><dd>Gramática tradicional.</dd></div></dl>
+          </article>
+          <article id="lens-descriptivo" role="tabpanel" aria-labelledby="lens-tab-descriptivo" data-lens-panel="descriptivo" hidden>
+            <p class="lens-question">¿Cómo se habla realmente?</p>
+            <h3>Registra cuándo, dónde y quiénes usan la forma.</h3>
+            <dl><div><dt>Objetivo</dt><dd>Analizar el uso sin juicios de valor.</dd></div><div><dt>Unidad</dt><dd>El corpus y el dato empírico.</dd></div><div><dt>Predominio</dt><dd>Lingüística histórica y estructuralismo.</dd></div></dl>
+          </article>
+          <article id="lens-explicativo" role="tabpanel" aria-labelledby="lens-tab-explicativo" data-lens-panel="explicativo" hidden>
+            <p class="lens-question">¿Por qué la gramática tiene esta forma?</p>
+            <h3>Modela el conocimiento que hace posible esa construcción.</h3>
+            <dl><div><dt>Objetivo</dt><dd>Explicar la competencia lingüística.</dd></div><div><dt>Unidad</dt><dd>La gramática internalizada y los universales.</dd></div><div><dt>Predominio</dt><dd>Gramática generativa.</dd></div></dl>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="knowledge-check" id="comprueba" aria-labelledby="check-title">
+      <div class="check-intro">
+        <p>Comprobación de aprendizaje</p>
+        <h2 id="check-title">Conecta las evidencias</h2>
+        <p>Responde cuatro preguntas. Recibirás retroalimentación inmediata para revisar las relaciones clave, no solo las fechas.</p>
+        <div class="score-display" aria-live="polite"><strong data-score>0</strong><span>de 4 conexiones correctas</span></div>
+      </div>
+      <form class="quiz" data-quiz>
+        <fieldset data-question>
+          <legend>¿Qué vuelve científico al método comparativo?</legend>
+          <label><input type="radio" name="q1" value="a"> La semejanza visual entre palabras.</label>
+          <label><input type="radio" name="q1" value="b" data-correct> Las correspondencias fonéticas regulares entre cognados.</label>
+          <label><input type="radio" name="q1" value="c"> La elección de una lengua de prestigio.</label>
+          <p class="question-feedback" aria-live="polite"></p>
+        </fieldset>
+        <fieldset data-question>
+          <legend>¿Qué diferencia la clasificación tipológica de la genealógica?</legend>
+          <label><input type="radio" name="q2" value="a" data-correct> Agrupa por estructura, no por origen común.</label>
+          <label><input type="radio" name="q2" value="b"> Solo estudia lenguas antiguas.</label>
+          <label><input type="radio" name="q2" value="c"> Establece reglas de uso correcto.</label>
+          <p class="question-feedback" aria-live="polite"></p>
+        </fieldset>
+        <fieldset data-question>
+          <legend>Para los neogramáticos, ¿qué explica una aparente irregularidad?</legend>
+          <label><input type="radio" name="q3" value="a"> El azar en el habla individual.</label>
+          <label><input type="radio" name="q3" value="b"> Una falla de toda ley fonética.</label>
+          <label><input type="radio" name="q3" value="c" data-correct> Otra ley o un proceso de analogía.</label>
+          <p class="question-feedback" aria-live="polite"></p>
+        </fieldset>
+        <fieldset data-question>
+          <legend>¿Qué enfoque toma el corpus como unidad de análisis?</legend>
+          <label><input type="radio" name="q4" value="a"> Normativo.</label>
+          <label><input type="radio" name="q4" value="b" data-correct> Descriptivo.</label>
+          <label><input type="radio" name="q4" value="c"> Explicativo.</label>
+          <p class="question-feedback" aria-live="polite"></p>
+        </fieldset>
+        <div class="quiz-actions">
+          <button class="primary-action" type="submit">Comprobar respuestas</button>
+          <button class="text-action" type="reset">Intentar de nuevo</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="glossary" aria-labelledby="glossary-title">
+      <div class="glossary-heading">
+        <p>Vocabulario para seguir investigando</p>
+        <h2 id="glossary-title">Glosario esencial</h2>
+        <p>Abre cada ficha para consultar su definición completa.</p>
+      </div>
+      <div class="glossary-list">
+        <button type="button" data-term="analogia"><span>Analogía</span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14m-7-7 7 7-7 7"/></svg></button>
+        <button type="button" data-term="diacronia"><span>Diacronía</span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14m-7-7 7 7-7 7"/></svg></button>
+        <button type="button" data-term="ley"><span>Ley fonética</span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14m-7-7 7 7-7 7"/></svg></button>
+        <button type="button" data-term="metodo"><span>Método comparativo</span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14m-7-7 7 7-7 7"/></svg></button>
+        <button type="button" data-term="prescriptivismo"><span>Prescriptivismo</span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14m-7-7 7 7-7 7"/></svg></button>
+        <button type="button" data-term="racionalismo"><span>Racionalismo</span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14m-7-7 7 7-7 7"/></svg></button>
+      </div>
+    </section>
+
+    <section class="references" aria-labelledby="references-title">
+      <h2 id="references-title">Referencias</h2>
+      <ol>
+        <li>Campbell, L. (2013). <cite>Historical linguistics: An introduction</cite> (3rd ed.). Edinburgh University Press.</li>
+        <li>Mounin, G. (1979). <cite>Historia de la lingüística. Desde los orígenes al siglo XX</cite>. Gredos.</li>
+        <li>Robins, R. H. (1997). <cite>A short history of linguistics</cite> (4th ed.). Longman.</li>
+        <li>Tusón, J. (1997). <cite>Aproximación a la historia de la lingüística</cite>. Teide.</li>
+      </ol>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <img src="assets/logo-cecar.png" alt="CECAR, Corporación Universitaria del Caribe" width="286" height="89">
+    <p>Recurso Educativo Digital · Lingüística General</p>
+    <a href="#inicio">Volver al inicio <span aria-hidden="true">↑</span></a>
+  </footer>
+
+  <dialog class="term-dialog" data-term-dialog aria-labelledby="term-title">
+    <button class="dialog-close" type="button" aria-label="Cerrar definición" data-dialog-close>
+      <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></svg>
+    </button>
+    <p>Glosario</p>
+    <h2 id="term-title" data-term-title></h2>
+    <div data-term-definition></div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
